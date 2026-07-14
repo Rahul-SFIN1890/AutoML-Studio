@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Trained Models
+models/*.pkl
+*.joblib
+
+# Prediction Outputs
+predictions/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+.DS_Store
